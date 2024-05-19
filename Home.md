@@ -1,7 +1,8 @@
 ShiftReg Arduino is a library that helps to interact with 74HC595 Shift Register.
 
 1. Create ShiftReg object providing 3 pins:
-`ShiftReg shiftReg(4,5,6); // ShiftReg(int dataPin, int latchPin, int clockPin);`
+`ShiftReg shiftReg(4,5,6); 
+// ShiftReg(int dataPin, int latchPin, int clockPin);`
 
 2. Initialize object with begin method:
 `shiftReg.begin();`
